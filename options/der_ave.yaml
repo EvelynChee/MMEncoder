@@ -1,0 +1,24 @@
+model: der
+dataset: ave
+modalities: [visual,audio]
+
+seed: 1993
+run_list: [0,1,2]
+
+all_test_data: False
+
+classification_loss: ce
+
+memory_size: 200 
+memory_sample_batch: 1
+
+alpha: 1.0
+beta: 1.0
+
+lr: 0.0001
+weight_decay: 0.00001
+scheduling: cosine
+optimizer: adam
+epochs: 20
+
+no_progressbar: True

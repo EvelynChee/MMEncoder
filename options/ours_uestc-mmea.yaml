@@ -1,0 +1,34 @@
+model: ours
+dataset: uestc-mmea
+modalities: [visual,inertial]
+
+seed: 1993
+run_list: [0,1,2]
+
+all_test_data: False
+
+memory_size: 200 
+memory_sample_batch: 1
+   
+n_experts: 10
+   
+classification_loss: ce
+
+align_loss:
+  lambda: 1.0
+  temperature: 0.07
+  
+preserve_loss:
+  lambda: 10.0
+  temperature: 0.07
+  
+distil_loss:
+  lambda: 1.0
+
+lr: 0.0001
+weight_decay: 0.00001
+scheduling: cosine
+optimizer: adam
+epochs: 20
+
+no_progressbar: True
