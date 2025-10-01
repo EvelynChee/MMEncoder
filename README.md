@@ -1,4 +1,4 @@
-# Multi-Modal Continual Learning via Cross-Modality Adapters and Representation Alignment with Knowledge Preservation
+# Multi-Modal Continual Learning via Cross-Modality Adapters and Representation Alignment with Knowledge Preservation (ECAI 2025)
 
 ## Setup
 
