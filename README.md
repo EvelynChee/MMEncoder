@@ -1,5 +1,7 @@
 # Multi-Modal Continual Learning via Cross-Modality Adapters and Representation Alignment with Knowledge Preservation (ECAI 2025)
 
+Link to paper: https://ebooks.iospress.nl/volumearticle/75854?_gl=1*113zdvc*_up*MQ..*_ga*MTk1NjU0NTgyNC4xNzYxMzE5MTU5*_ga_6N3Q0141SM*czE3NjEzMTkxNTkkbzEkZzAkdDE3NjEzMTkxNTkkajYwJGwwJGgw
+
 ## Setup
 
 This implementation has been tested on Python 3.10, Ubuntu 22.04, CUDA 12.2. 
